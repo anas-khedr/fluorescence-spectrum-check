@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218971.svg)](https://doi.org/10.5281/zenodo.25218971)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218970.svg)](https://doi.org/10.5281/zenodo.25218970)
 
 # Fluorescence spectrum check
 
@@ -77,19 +77,21 @@ and every import, analysis, report and calibration path works.
 
 ## Citing it
 
-Cite the version you used. The archived release is:
+Cite the version you used. The archived releases are:
 
-> Khedr, A. *Fluorescence spectrum check*, version 0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25218971
+> Khedr, A. *Fluorescence spectrum check*, version 0.1.1. Zenodo. https://doi.org/10.5281/zenodo.25218970
 
-`10.5281/zenodo.25218971` is the DOI for v0.1.0. `10.5281/zenodo.25218970` always resolves to the latest
-version. `CITATION.cff` holds the same metadata, and GitHub renders a "Cite this repository" button from it.
+`10.5281/zenodo.25218970` always resolves to the latest version; each release also gets its own
+version DOI (v0.1.0 is `10.5281/zenodo.25218971`). `CITATION.cff` holds the same metadata and
+carries the all-versions DOI, so it stays correct for every future release. GitHub renders a
+"Cite this repository" button from it.
 
-Zenodo archives each GitHub release and mints a DOI for it, reading the licence from `.zenodo.json`,
-then `CITATION.cff`, then the licence set on the repository. A DOI can only be reserved before
-publication on a manual Zenodo upload, not through the GitHub integration.
+Zenodo archives each GitHub release and mints a DOI for it, reading the licence from
+`.zenodo.json`, then `CITATION.cff`, then the licence set on the repository. A DOI can only be
+reserved before publication on a manual Zenodo upload, not through the GitHub integration.
 
-If you use data from another database as well, cite that database too: the tool computes, it does
-not measure.
+If you use data from another database as well, cite that database too: the tool computes, it
+does not measure.
 
 ## Licence, by part
 
