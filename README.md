@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218971.svg)](https://doi.org/10.5281/zenodo.25218971)
+
 # Fluorescence spectrum check
 
 A browser tool for reading fluorescence spectra and the numbers around them: emission peak,
@@ -75,17 +77,19 @@ and every import, analysis, report and calibration path works.
 
 ## Citing it
 
-`CITATION.cff` holds the citation metadata: Anas Khedr, *Fluorescence spectrum check*,
-version 1.0.0, Apache-2.0. Replace the `repository-code` placeholder with the repository URL
-once it exists.
+Cite the version you used. The archived release is:
 
-For a DOI, connect the repository to Zenodo, then create a GitHub release. Zenodo mints a DOI
-per release and reads the licence from `.zenodo.json`, then `CITATION.cff`, then the licence
-set on the repository. A DOI can only be reserved *before* publication on a manual Zenodo
-upload, not through the GitHub integration.
+> Khedr, A. *Fluorescence spectrum check*, version 0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25218971
 
-If you use the tool, cite the version you used. If you also use data from another database,
-cite that database too: the tool computes, it does not measure.
+`10.5281/zenodo.25218971` is the DOI for v0.1.0. `10.5281/zenodo.25218970` always resolves to the latest
+version. `CITATION.cff` holds the same metadata, and GitHub renders a "Cite this repository" button from it.
+
+Zenodo archives each GitHub release and mints a DOI for it, reading the licence from `.zenodo.json`,
+then `CITATION.cff`, then the licence set on the repository. A DOI can only be reserved before
+publication on a manual Zenodo upload, not through the GitHub integration.
+
+If you use data from another database as well, cite that database too: the tool computes, it does
+not measure.
 
 ## Licence, by part
 

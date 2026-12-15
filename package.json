@@ -1,6 +1,6 @@
 {
   "name": "fluorescence-spectrum-check",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Read a fluorescence emission spectrum: peak, width, area, centroid, Stokes shift, quantum yield, excitation-emission maps, lifetime fits and multivariate calibration.",
