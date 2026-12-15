@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Fluorescence spectrum check"
+version: 1.0.0
+abstract: >-
+  A browser tool for reading fluorescence spectra: emission peak, width, area, centroid and
+  Stokes shift with stated uncertainties, rule-based checks, quantum yield by the relative
+  method, excitation-emission maps, lifetime fits and PLS/PCR calibration. It computes from
+  spectra the user supplies; no spectral library is bundled.
+authors:
+  - family-names: Khedr
+    given-names: Anas
+license: Apache-2.0
+notes: >-
+  The code is Apache-2.0. The compound descriptions in src/data/wikipedia-profiles.ts are
+  CC BY-SA 4.0 (Wikipedia), and no spectral data is included.
+repository-code: "https://github.com/REPLACE-WITH-YOUR-ACCOUNT/fluorescence-spectrum-check"
+keywords:
+  - fluorescence
+  - spectroscopy
+  - emission spectrum
+  - quantum yield
+  - Stokes shift
+  - lifetime
+  - calibration

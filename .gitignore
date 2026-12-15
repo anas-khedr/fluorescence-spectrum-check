@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+.vite/
+
+# Library data belongs to whoever supplied it; never commit it by accident.
+src/data/local/library.ts

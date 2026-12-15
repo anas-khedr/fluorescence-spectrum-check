@@ -1,0 +1,35 @@
+Fluorescence spectrum check
+Copyright 2026 Anas Khedr
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Third-party code
+----------------
+React, React DOM, Vite, @vitejs/plugin-react and the TypeScript compiler are used at build
+time or bundled at runtime under their own permissive licences. The versions, licences and
+source links are listed in THIRD-PARTY.md.
+
+Compound descriptions ARE included, under a different licence
+--------------------------------------------------------------
+src/data/wikipedia-profiles.ts holds short descriptions of compounds taken from Wikipedia,
+with the article URL on each entry. That file is licensed CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/): attribution to Wikipedia, and share-alike
+on that text. It is NOT covered by the Apache License above. The app shows the attribution and
+the article link beside each description.
+
+Spectral data is NOT included
+-----------------------------
+This repository contains no spectra, no compound descriptions and no fingerprint notes.
+Those were part of the hosted build and are not part of this source tree. They are not
+covered by the Apache licence above and remain the property of the databases, encyclopaedia
+and publications they were read from.
+
+The absorption and emission spectra in the hosted build came from the PhotochemCAD databases
+(photochemcad.com, and the Oregon Medical Laser Center mirror at omlc.org). Neither source
+publishes terms that permit redistribution: photochemcad.com carries a warranty disclaimer
+and no grant, and the mirror states no terms at all. Nothing from either is redistributed
+here, and a copy obtained by anyone else is used under that source's terms, not under the
+Apache licence.
+
+If you supply data of your own, it stays yours (or its authors'): src/data/local/library.ts
+is git-ignored so it cannot be committed to this repository by accident.
